@@ -11,6 +11,7 @@ Possibilities:
          1. Registeration
          1. View Organisations
       1. View Models - _is this needed if we're using REST?_
+      1. Rest API
    1. Infrastructure layer
       1. DB
 
